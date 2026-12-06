@@ -1,2 +1,2 @@
-# silver-surfer-alchemy
+#global-alpha-syndicate
 Journal 
